@@ -11,9 +11,13 @@ Ajax/Fetch API/JSON
  
 Deploying a Basic Website
 Shared hosting [InMotion,Hostgator]
+
 Learn the basics of cPanel
+
 Upload a site FTP[FileZilla]
+
 Register a domain name and learn about DNS/Name Servers
+
 What are Name Servers.
   
 Web Development in 2018 - A Practical Guide
@@ -23,8 +27,11 @@ https://www.youtube.com/watch?v=Zftx68K-1D4
 
 Where to next 
 HTML/CSS Frameworks                                         Bootstrap 
+
 Frontend Javascript Framework                          React 
+
 Server Side Langauge/ Technology                     Node.js, Python
+
 Database                                                                 MongoDB
 
 HTML/CSS Frameworks 
@@ -32,6 +39,7 @@ Twitter Bootstrap 4
 
 Front end JS Frameworks
 React       Redux(States), JSX
+
 Angular   
 Aurelia (light feels like vanilla JavaScript) 
 
@@ -40,10 +48,15 @@ Side Technologies you should learn
 GIT 
 Basic Command Line 
 NPM(node package manager) 
+
 APIS / REST    Learn how Rest APIs work. 
+
 HTTP/SSL                             HTTP requests, HTTPS
+
 CSS Pre-Processor              Sass or Less (logic and stuff we can use) 
+
 Webpack & Babel               Module Loader & JS compiler (
+
 State Managers 
 
 Server Side Technology 
