@@ -108,3 +108,9 @@ Create simple to advance web applications
 Create secure REST APIs
 Deploy & maintain applications
 Administer databases 
+
+
+
+
+
+Use Chrome over safari
